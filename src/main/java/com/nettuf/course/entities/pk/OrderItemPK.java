@@ -1,18 +1,20 @@
 package com.nettuf.course.entities.pk;
 
+import java.io.Serial;
 import java.io.Serializable;
 import java.util.Objects;
 
-import javax.persistence.Embeddable;
-import javax.persistence.JoinColumn;
-import javax.persistence.ManyToOne;
+import jakarta.persistence.Embeddable;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
 
 import com.nettuf.course.entities.Order;
 import com.nettuf.course.entities.Product;
 
 @Embeddable
 public class OrderItemPK implements Serializable{
-	
+
+	@Serial
 	private static final long serialVersionUID = 1L;
 	
 	@ManyToOne
